@@ -1,0 +1,77 @@
+/* Blog Editor Styles */
+.editor-toolbar {
+    background-color: #f8f9fa;
+    padding: 0.5rem;
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+    margin-bottom: 1rem;
+}
+
+.editor-toolbar .btn {
+    margin-right: 0.25rem;
+    padding: 0.375rem 0.75rem;
+}
+
+#content {
+    font-family: 'Courier New', monospace;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Image Upload Area */
+.image-upload-area {
+    border: 2px dashed #dee2e6;
+    border-radius: 8px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.image-upload-area:hover {
+    border-color: #0d6efd;
+    background-color: #f8f9fa;
+}
+
+.image-upload-area.dragover {
+    border-color: #0d6efd;
+    background-color: #e7f1ff;
+}
+
+.image-preview img {
+    max-width: 100%;
+    height: auto;
+    max-height: 400px;
+    border-radius: 8px;
+}
+
+/* Blog Image */
+.blog-post-image img {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Preview Area */
+#previewArea {
+    background-color: #f8f9fa;
+}
+
+#previewArea .card-body {
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .editor-toolbar {
+        flex-wrap: wrap;
+    }
+    
+    .editor-toolbar .btn {
+        margin-bottom: 0.25rem;
+    }
+}
+
